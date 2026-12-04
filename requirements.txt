@@ -1,3 +1,5 @@
-Flask>=3.1,<4.0
-mysql-connector-python>=9.0,<10.0
-cryptography>=44.0
+cryptography>=42
+flask>=3
+pandas
+numpy
+# opsional, hanya untuk uji_frontend.py: playwright

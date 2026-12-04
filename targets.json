@@ -1,0 +1,13 @@
+{"ditetapkan_sebelum_pengujian": true,
+ "catatan": "Target ditetapkan sebelum benchmark dijalankan. Lingkungan: sandbox 1 vCPU, 4 GB RAM, SQLite, in-process (bukan perangkat target instansi).",
+ "dataset_baris": 50000, "pengulangan": 5,
+ "target": {
+  "T1_baca_rekaman_lengkap_p95_ms": 3.0, "T1_throughput_min_ops_s": 500,
+  "T2_baca_minimal_p95_ms": 1.0,
+  "T3_cari_eksak_p95_ms": 1.0,
+  "T4_insert_commit_p50_rasio_maks": 2.0,
+  "T5a_agregat_kolom_plain_rasio_maks": 1.5, "T5b_agregat_kolom_terenkripsi_detik_maks": 5.0,
+  "T6_http_baca_p95_ms": 10.0,
+  "T7_pertumbuhan_penyimpanan_rasio_maks": 3.0,
+  "T8_backup_restore_rasio_maks": 5.0,
+  "T9_error_rate_maks": 0.0, "T10_kebenaran_sampel_min_persen": 100.0}}
