@@ -3,6 +3,8 @@
 
 **MySQL Privacy Engineering Toolkit for Sensitive Data Discovery, Protection, and Security Verification**
 
+<sub>Awarded 4th place at the Final Hackathon DPR RI 2026.</sub>
+
 ## 1. About the Project
 
 ShhhQL is a database privacy engineering project developed for the **Final Hackathon DPR RI 2026 — Keamanan Data dan Informasi**, under the challenge:
@@ -105,6 +107,7 @@ ShhhQL is under active development. The repository currently contains the initia
 
 **Event:** Final Hackathon DPR RI 2026  
 **Theme:** Keamanan Data dan Informasi  
-**Challenge:** Database Bocor: Seberapa Jauh Data Pribadi Tetap Terlindungi?
+**Challenge:** Database Bocor: Seberapa Jauh Data Pribadi Tetap Terlindungi?  
+**Result:** 4th place (awardee)
 
 The project is intended to demonstrate practical data protection, continued access for authorized users, and recovery capabilities through implementation evidence and technical documentation.
